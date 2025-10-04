@@ -1,0 +1,86 @@
+name: Bug Report
+description: Report a bug or unexpected behavior
+labels: [bug]
+body:
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: Short description of the bug.
+      placeholder: e.g. "App crashes on login"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: List the steps to reproduce the bug.
+      placeholder: |
+        1. 
+        2. 
+        3. 
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What should happen.
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+      description: What actually happens.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Extra info, screenshots, or logs.
+
+
+name: Feature Request
+description: Suggest a new feature or improvement
+labels: [enhancement]
+body:
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: Short description of the feature.
+      placeholder: e.g. "Add dark mode support"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: Why is this feature needed?
+      placeholder: e.g. "Improves accessibility for users in low-light environments."
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: How should it work?
+      placeholder: e.g. "Add a toggle in settings to switch themes."
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Any extra context or references.
+
+
+Summary
+Describe your changes
+
+Linked Issues
+closes #ISSUE_NUMBER
+
+Pre-PR Checklist
+ Tests added/updated (if applicable)
+ Documentation updated
+ Ready for review
+Type of Change
+ feat: New feature
+ fix: Bug fix
+ docs: Documentation update
+ chore/refactor: Maintenance or code restructure
+Notes for Reviewers
+Anything important for the reviewer to know
